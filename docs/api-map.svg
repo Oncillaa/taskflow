@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590">
+  <title>TaskFlow – карта текущего API</title>
+  <desc>Диаграмма по исходному коду, а не скриншот запущенного приложения. У API есть регистрация, вход и получение профиля.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#28364b" opacity=".28"/></pattern>
+  </defs>
+  <rect width="1200" height="590" rx="24" fill="#0a0e16"/>
+  <rect x="1" y="1" width="1198" height="588" rx="23" fill="url(#grid)" stroke="#283b52"/>
+  <g font-family="Arial,DejaVu Sans,sans-serif">
+    <text x="54" y="66" font-size="17" fill="#73a9d8" letter-spacing="3">ONCILLA / API MAP</text>
+    <text x="54" y="117" fill="#e9f2ff" font-size="43" font-weight="bold">TaskFlow</text>
+    <text x="55" y="151" font-size="20" fill="#adbbcc">Текущая основа API: учётные записи и профили</text>
+    <text x="1146" y="69" text-anchor="end" font-size="15" fill="#8196ad">SOURCE-BASED · НЕ СКРИНШОТ</text>
+    <g fill="#121c2d" stroke="#3b5573">
+      <rect x="54" y="204" width="330" height="153" rx="12"/>
+      <rect x="435" y="204" width="330" height="153" rx="12"/>
+      <rect x="816" y="204" width="330" height="153" rx="12"/>
+    </g>
+    <g fill="#59a5fa" stroke="#59a5fa">
+      <path d="M384 280h50m-9-7 9 7-9 7" fill="none" stroke-width="2"/>
+      <path d="M765 280h50m-9-7 9 7-9 7" fill="none" stroke-width="2"/>
+    </g>
+    <g font-family="DejaVu Sans Mono,monospace">
+      <text x="76" y="242" font-size="14" fill="#59a5fa">POST</text>
+      <text x="76" y="275" font-size="19" fill="#e9f2ff">/auth/register</text>
+      <text x="458" y="242" font-size="14" fill="#59a5fa">POST</text>
+      <text x="458" y="275" font-size="19" fill="#e9f2ff">/auth/login</text>
+      <text x="838" y="242" font-size="14" fill="#87cfa4">GET</text>
+      <text x="838" y="275" font-size="19" fill="#e9f2ff">/users/me</text>
+    </g>
+    <g fill="#aebdce" font-size="17">
+      <text x="76" y="316">Создание аккаунта</text>
+      <text x="458" y="316">Проверка данных и токен</text>
+      <text x="838" y="316">Текущий профиль</text>
+    </g>
+    <path d="M219 357v37h762v-37M600 357v37" stroke="#45617f" stroke-width="2" fill="none"/>
+    <rect x="186" y="394" width="828" height="72" rx="11" fill="#101827" stroke="#3b5573"/>
+    <text x="600" y="426" text-anchor="middle" fill="#e9f2ff" font-size="20" font-weight="bold">FastAPI · SQLAlchemy · Pydantic</text>
+    <text x="600" y="450" text-anchor="middle" fill="#aebdce" font-size="15">Маршруты подключены с префиксом /api/v1</text>
+    <line x1="54" x2="1146" y1="510" y2="510" stroke="#263c52"/>
+    <text x="54" y="545" font-size="17" fill="#aebdce">Задачи, доски и веб-интерфейс в текущем дереве не обнаружены. Запуск не проверялся.</text>
+  </g>
+</svg>
