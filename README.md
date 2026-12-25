@@ -1,4 +1,4 @@
-![Oncilla Midnight • taskflow](docs/header.svg)
+![TaskFlow — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 # TaskFlow
 
