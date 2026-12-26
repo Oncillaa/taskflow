@@ -1,8 +1,10 @@
-![TaskFlow — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![TaskFlow · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 # TaskFlow
 
 Ранний прототип backend API для регистрации, авторизации и профиля пользователя. В этой версии нет интерфейса задач или досок.
+
+[Обзор API в Night Lab](static/index.html) · [Исходный код](app/)
 
 ## Схема API
 

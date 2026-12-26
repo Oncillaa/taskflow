@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>TaskFlow · Документация API</title>
+    <link rel="icon" href="mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><div class="wrap"><img src="mark.svg" alt="" width="36" height="36">ONCILLA</div></header>
+    <main class="wrap">
+        <section aria-labelledby="title">
+            <p class="eyebrow">Документация API</p>
+            <h1 id="title">TaskFlow</h1>
+            <p>Регистрация, вход и профиль пользователя. Открой описание методов или посмотри схему проекта в формате OpenAPI.</p>
+            <nav aria-label="Документация">
+                <a href="/docs">Swagger UI</a>
+                <a href="/redoc">ReDoc</a>
+                <a href="/openapi.json">Схема OpenAPI</a>
+            </nav>
+        </section>
+        <h2>Методы</h2>
+        <dl>
+            <div><dt>Регистрация</dt><dd><code>POST /api/v1/auth/register</code></dd></div>
+            <div><dt>Вход</dt><dd><code>POST /api/v1/auth/login</code></dd></div>
+            <div><dt>Мой профиль</dt><dd><code>GET /api/v1/users/me</code></dd></div>
+        </dl>
+    </main>
+</body>
+</html>
